@@ -1,0 +1,62 @@
+column,data_type,description,non_null_pct_full_file
+id,string,"Row identifier of this copy, made by Noctivel. It is not the source's listing number, cannot be turned back into a web address and differs from the identifier of the same row in any other copy or in the full dataset.",100
+record_kind,string,"What one row is: property, auction_lot, project_bundle (a development with several units), package (several properties offered together), portfolio_card (a card for a loan portfolio, without property facts), announcement or article (pages of a seller, without property facts).",100
+operation_type,string,"Venta (sale), Renta (rent) or Traspaso (transfer).",100
+property_type,string,"Property type in a short common vocabulary: Casa, Casa en condominio, Departamento, Vivienda (dwelling, house or apartment not stated), Terreno, Local comercial, Oficina, Bodega / Nave industrial, Edificio, Rancho / Finca, Hotel, Consultorio, Desarrollo, Plaza / Centro comercial, Otro. Empty when the source does not say.",100
+property_type_source,string,Property type label as the source publishes it. Empty when there is no label field (any type was then read from a fixed wording of the source).,100
+sale_instrument,string,What is offered: property (the property) or rights_assignment (assignment of rights over a mortgage case or an adjudication; it is not title to the property).,100
+legal_situation,string,"Category taken from the source's own label: adjudicated, litigation, overdue_loan, trust, auction, dation_in_payment, or ordinary_listing (no recovery label).",88
+legal_stage,string,"Stage of the legal process as the source labels it, in a common vocabulary: pre_lawsuit, lawsuit_filed, notification, answer, evidence, judgment, appeal, enforcement, auction, adjudication, deed, possession, settlement, concluded, other.",0
+possession,string,"with_possession, without_possession or vacant, only where the source states it. Empty means not stated, not 'without'.",0
+situation_source,string,"The category labels behind the columns above, separated by ' | ': the source's own labels or, where the README of the full file says so, words matched in the source's text. Only labels from a closed list per source.",100
+price_amount,integer,"Price the source offers, in whole units of price_currency (rounded, no cents). Not a closing price. See price_kind.",43.3
+price_currency,string,"MXN or USD. Where the source states no currency, MXN is assumed. Not converted.",43.3
+price_kind,string,"asking (list price), promotional (the source's promotional price), auction (price in an auction or litigation catalogue), current_or_starting_bid.",43.3
+price_upper,integer,"Upper end when the source gives a price range, as a full amount in whole pesos (rounded). price_amount is then the lower end (empty if the lower end could not be read).",0
+appraisal_value,integer,"Appraisal or commercial value the source states for the property, as a full amount in whole units of the source's currency (rounded; the sources that give it quote pesos).",0
+appraisal_date,date,"Date of the appraisal, where the source states it.",0
+location_state,string,State normalized to the 32 federal entities (15 = 'Estado de México').,100
+location_state_code,string,"Two-digit INEGI code of the state ('01' to '32'), text with leading zero. Assigned from the state name: the one the source gives (spellings and abbreviations included) or, where location_state_method says so, the state of the municipality name it gives.",100
+location_state_method,string,'source' (the state the source gives) or 'derived_from_municipality' (the source gives no usable state and the municipality name it gives belongs to a single state).,100
+location_municipality,string,"Municipality (or Mexico City borough): the official name for the INEGI code, from CONAPO's 2020 municipal list.",95.6
+location_municipality_code,string,Five-digit INEGI code: state code + municipality code.,95.6
+location_municipality_method,string,"How the municipality was assigned: 'source_name' (the source's municipality field), 'source_city_name' (the source gives a city name), 'source_address' (read from the source's address or text). Names are matched to CONAPO's 2020 municipal list ignoring accents, case and punctuation; rows by short or long form: 594; by the alias table in the README of the full dataset: 545; by normalized spelling: 154.",95.6
+location_city,string,"City or locality as the source names it, or its municipality name when that is not one of the official names.",100
+location_neighborhood,string,"Colonia or development name as the source gives it, not normalized. Where the source's field also held address text or a remark that is not part of the name, that part was removed or the value left empty (flag_neighborhood_trimmed). For damaged characters see flag_neighborhood_text_repaired and flag_neighborhood_text_damaged.",98
+location_postal_code,string,"Five-digit postal code, as published. For Mexico City, a leading zero the source had lost is restored.",83
+latitude,float,"Latitude as the source publishes it, not verified against the address. In litigation, rights-assignment and without-possession rows it is rounded to 3 or 2 decimals: see coords_rounded_decimals.",0
+longitude,float,"Longitude as the source publishes it, not verified against the address. In litigation, rights-assignment and without-possession rows it is rounded to 3 or 2 decimals: see coords_rounded_decimals.",0
+bedrooms,integer,Bedrooms as published. 0 or blank in the source is delivered empty.,0
+bathrooms,float,Bathrooms as published. 0 or blank in the source is delivered empty.,0
+parking_spaces,integer,Parking spaces as published. 0 or blank is delivered empty (none or not stated).,0
+area_built_m2,float,Built area in square metres. 0 or blank in the source is delivered empty.,79
+area_land_m2,float,Land area in square metres. 0 or blank in the source is delivered empty.,98.9
+area_unspecified_m2,float,Surface the source gives without saying whether it is built or land area.,0
+units_in_record,integer,"Number of units covered by the row, where the row is a development or a batch.",0
+land_use,string,Land-use label as the source gives it.,0
+payment_terms,string,"cash, cash_or_credit or credit, as the source states.",0
+source_segment,string,Section or channel of the source the row comes from (see the README of the full file).,0
+published_date,date,Date the source records as the record's publication date.,100
+updated_date,date,Date the source records as the record's last modification.,100
+catalog_date,string,"Date of the catalogue the row comes from, as precise as the catalogue gives it (year-month-day or year-month).",0
+archived_date,date,Date of the web-archive capture the row was recovered from.,0
+collected_at,datetime,"When Noctivel's software saved the record (local time, Mexico).",100
+flag_no_price,integer,1 when there is no price.,100
+flag_price_low,integer,"1 when the price is implausibly low for a total price (sale or auction under MXN 50,000 or USD 2,500; rent under MXN 500 or USD 25): often a placeholder or a part payment.",100
+flag_price_high,integer,"1 when the price is implausibly high (sale over MXN 1,000 million or USD 50 million; rent over MXN 5 million or USD 250,000).",100
+flag_price_range,integer,1 when the source gives a range of prices.,100
+flag_area_anomaly,integer,"1 when an area is negative, between 0 and 5 m², or huge (built over 100,000 m², other areas over 10 million m²).",100
+flag_rooms_anomaly,integer,"1 when bedrooms or bathrooms are negative, or over 50 on anything but a hotel or a building; or when parking spaces are negative, or over 50 on a dwelling.",100
+flag_no_coordinates,integer,1 when there are no coordinates.,100
+flag_coords_outside_mexico,integer,1 when the coordinates fall outside Mexico's bounding box.,100
+flag_coords_repeated,integer,"1 when 10 or more rows of the full file share exactly the same coordinates as the source publishes them, before any rounding (a development or a default map point).",100
+coords_rounded_decimals,integer,"Decimals latitude and longitude were rounded to, in rows that may be occupied homes. In litigation (legal_situation) or rights-assignment (sale_instrument) rows: 2 (around 1 km) where legal_stage is pre_lawsuit, lawsuit_filed, notification, answer, evidence or judgment; 3 (about 100 m) in the others. Outside those two cases: 3 where the source states the property is without possession (possession). Empty: not rounded, the coordinates are as the source publishes them (or there are none). In the full file: 0 rows at 3 and 0 at 2; 0 of them only for being without possession.",0
+flag_state_unresolved,integer,1 when the row has no state after normalization.,100
+flag_municipality_other_state,integer,1 when the source's municipality name is not found in the state it gives but is the name of a municipality of another state. Nothing is corrected.,100
+flag_neighborhood_trimmed,integer,"1 when location_neighborhood was cut or emptied because the source's field held address text, a remark that is not part of the name, or a person's name not confirmed as a place.",100
+flag_neighborhood_text_repaired,integer,"1 when location_neighborhood had a '¡' or an 'Õ' inside a word, from a wrong character table at the source, restored to 'Á' or 'Í'.",100
+flag_neighborhood_text_damaged,integer,"1 when location_neighborhood still has characters damaged at the source (for example '?' in place of an accented letter or ñ, sometimes with the following letters lost) that cannot be restored without guessing. The value is delivered as the source has it.",100
+flag_sold_or_committed,integer,1 when the source marks the record as sold or committed for sale.,100
+flag_date_anomaly,integer,1 when a date of the record is before 2000 or after 2040.,100
+flag_repeated_content,integer,"1 when an earlier row of the full file that has a price, an area or coordinates shows the same type, price, areas, rooms, municipality, neighborhood and coordinates (compared before any rounding). Identical units of one development also match. No row is deleted.",100
+flag_duplicate_in_source,integer,"1 when the source offers the same property twice (web page and catalogue), as matched by the collector.",100
