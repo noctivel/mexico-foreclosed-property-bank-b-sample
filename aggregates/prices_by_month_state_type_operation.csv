@@ -1,0 +1,53 @@
+month,month_basis,state_code,state,property_type,operation_type,sale_instrument,currency,listings,priced_listings,price_p25,price_median,price_p75,area_priced_listings,price_per_m2_median
+2001-10,publication date,11,Guanajuato,Local comercial,Venta,property,MXN,11,11,209600,296500,427700,11,6902
+2001-10,publication date,28,Tamaulipas,Casa,Venta,rights_assignment,Not stated,10,,,,,,
+2003-11,publication date,18,Nayarit,Local comercial,Venta,rights_assignment,Not stated,12,,,,,,
+2005-09,publication date,15,Estado de México,Casa,Venta,rights_assignment,Not stated,14,,,,,,
+2005-09,publication date,20,Oaxaca,Terreno,Venta,rights_assignment,Not stated,46,,,,,,
+2005-09,publication date,23,Quintana Roo,Casa,Venta,rights_assignment,Not stated,16,,,,,,
+2005-09,publication date,30,Veracruz,Terreno,Venta,rights_assignment,Not stated,12,,,,,,
+2006-05,publication date,10,Durango,Terreno,Venta,rights_assignment,Not stated,11,,,,,,
+2006-05,publication date,11,Guanajuato,Terreno,Venta,rights_assignment,Not stated,27,,,,,,
+2006-05,publication date,24,San Luis Potosí,Casa,Venta,rights_assignment,Not stated,10,,,,,,
+2006-05,publication date,24,San Luis Potosí,Local comercial,Venta,rights_assignment,Not stated,10,,,,,,
+2006-05,publication date,26,Sonora,Casa,Venta,rights_assignment,Not stated,43,,,,,,
+2006-05,publication date,28,Tamaulipas,Terreno,Venta,rights_assignment,Not stated,27,,,,,,
+2006-05,publication date,30,Veracruz,Casa,Venta,rights_assignment,MXN,12,12,466000,466000,547425,12,8801
+2006-05,publication date,30,Veracruz,Casa,Venta,rights_assignment,Not stated,15,,,,,,
+2006-05,publication date,30,Veracruz,Terreno,Venta,rights_assignment,Not stated,16,,,,,,
+2006-05,publication date,32,Zacatecas,Casa,Venta,rights_assignment,Not stated,10,,,,,,
+2006-05,publication date,32,Zacatecas,Terreno,Venta,rights_assignment,Not stated,16,,,,,,
+2008-10,publication date,11,Guanajuato,Terreno,Venta,rights_assignment,Not stated,19,,,,,,
+2011-01,publication date,15,Estado de México,Departamento,Venta,rights_assignment,MXN,11,11,571600,696400,1088200,11,14052
+2011-01,publication date,15,Estado de México,Departamento,Venta,rights_assignment,Not stated,11,,,,,,
+2011-01,publication date,21,Puebla,Terreno,Venta,rights_assignment,Not stated,13,,,,,,
+2011-01,publication date,28,Tamaulipas,Local comercial,Venta,property,Not stated,16,,,,,,
+2011-01,publication date,30,Veracruz,Terreno,Venta,rights_assignment,Not stated,17,,,,,,
+2011-02,publication date,05,Coahuila,Terreno,Venta,rights_assignment,Not stated,13,,,,,,
+2011-09,publication date,12,Guerrero,Terreno,Venta,property,Not stated,11,,,,,,
+2012-07,publication date,02,Baja California,Departamento,Venta,property,Not stated,40,,,,,,
+2012-11,publication date,16,Michoacán,Terreno,Venta,rights_assignment,MXN,15,15,844500,844500,982550,,
+2014-12,publication date,14,Jalisco,Casa,Venta,rights_assignment,MXN,15,15,334000,334000,363150,15,7174
+2014-12,publication date,15,Estado de México,Departamento,Venta,rights_assignment,MXN,52,52,828200,828200,882900,52,10721
+2015-06,publication date,02,Baja California,Departamento,Venta,property,Not stated,214,,,,,,
+2016-02,publication date,23,Quintana Roo,Terreno,Venta,property,MXN,14,14,835600,1178200,1514500,,
+2016-07,publication date,14,Jalisco,Casa,Venta,rights_assignment,Not stated,16,,,,,,
+2016-07,publication date,15,Estado de México,Casa,Venta,rights_assignment,MXN,32,32,458600,783700,1020050,32,10346
+2016-07,publication date,15,Estado de México,Casa,Venta,rights_assignment,Not stated,14,,,,,,
+2016-07,publication date,16,Michoacán,Casa,Venta,rights_assignment,MXN,14,14,448600,448600,470575,14,7603
+2016-07,publication date,23,Quintana Roo,Casa,Venta,rights_assignment,MXN,20,20,536475,586200,836100,20,15162
+2017-09,publication date,26,Sonora,Terreno,Venta,rights_assignment,Not stated,94,,,,,,
+2018-10,publication date,09,Ciudad de México,Local comercial,Venta,rights_assignment,MXN,10,10,482125,537050,628125,10,18798
+2018-12,publication date,02,Baja California,Departamento,Venta,rights_assignment,MXN,11,11,682000,682000,682000,11,10579
+2019-05,publication date,02,Baja California,Terreno,Venta,property,MXN,18,18,1650625,1759100,2010050,,
+2022-09,publication date,02,Baja California,Plaza / Centro comercial,Venta,rights_assignment,MXN,16,16,1496250,1617500,2065500,16,36886
+2022-10,publication date,15,Estado de México,Departamento,Venta,rights_assignment,MXN,23,23,693900,693900,693900,23,11346
+2023-08,publication date,14,Jalisco,Casa,Venta,rights_assignment,MXN,80,80,581000,581000,581000,80,10564
+2023-08,publication date,14,Jalisco,Terreno,Venta,rights_assignment,MXN,52,52,207200,207200,208100,,
+2023-10,publication date,02,Baja California,Otro,Venta,property,MXN,10,10,900000,1950000,7250000,,
+2024-05,publication date,16,Michoacán,Terreno,Venta,rights_assignment,MXN,97,97,158000,158000,158000,,
+2024-09,publication date,26,Sonora,Terreno,Venta,property,MXN,27,27,350800,350800,350800,,
+2025-10,publication date,15,Estado de México,Casa,Venta,rights_assignment,Not stated,10,,,,,,
+2026-04,publication date,15,Estado de México,Casa,Venta,rights_assignment,MXN,12,12,343478,343478,415750,,
+2026-04,publication date,30,Veracruz,Casa,Venta,rights_assignment,MXN,35,35,377781,393533,503799,,
+2026-06,publication date,10,Durango,Casa,Venta,rights_assignment,Not stated,10,,,,,,
